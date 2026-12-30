@@ -407,7 +407,7 @@ function renderHero(ev){
   if(ratio!=null) lede += ` At M${c}+ that's <b>${ratio<0.75?'quieter than':ratio>1.33?'busier than':'about'}</b> a typical ${ST.days===1?'day':ST.days+'-day stretch'} for ${esc(theName())} over the last ten years${ratio<0.75||ratio>1.33?` (${fmt(ratio)}×)`:''}.`;
   if(big) lede += ` The largest was <b>M${fmt(big.mag)}</b>, ${esc(big.place)}, ${ago(big.time)}${big.depth>=70?` — ${Math.round(big.depth)} km deep`:''}.`;
   if(alerts.length) lede += ` USGS issued a <b>${alerts.map(e=>e.alert).join(', ')}</b> PAGER alert (expected damage or fatalities) for ${alerts.length===1?'one of them':alerts.length+' of them'}.`;
-  if(!ev.length && ST.scope.type==='state') lede += ` Quiet is not nothing — it may mean the fault is locked.${(baseline()?.counts||[]).reduce((a,x)=>a+x,0)?` In ten years, ${esc(theName())} has had ${fmtN((baseline().counts).reduce((a,x)=>a+x,0))} quakes of M${mc()}+.`:''}`;
+  if(!ev.length && ST.scope.type==='state') lede += ` Quiet is not nothing: on a plate boundary it may mean the fault is locked, and inland it means strain is building very slowly.${(baseline()?.counts||[]).reduce((a,x)=>a+x,0)?` In ten years, ${esc(theName())} has had ${fmtN((baseline().counts).reduce((a,x)=>a+x,0))} quakes of M${mc()}+.`:''}`;
   $('lede').innerHTML=lede;
 }
 function fmtBig(x){ if(x>=1e6) return fmt(x/1e6)+'<small>M</small>'; if(x>=1e3) return fmt(x/1e3)+'<small>k</small>'; return x>=10?Math.round(x):fmt(x,x<1?2:1); }

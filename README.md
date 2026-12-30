@@ -46,7 +46,7 @@ Gardner–Knopoff space–time windows find each main shock and its aftershocks.
 - **Depth** — shallow crustal faulting vs. quakes inside sinking ocean slabs, down to ~700 km
 
 ### The map
-Esri Dark Gray Canvas. Dots sized by magnitude and coloured by age (or by depth). Click any one for magnitude type, depth, felt reports, MMI, PAGER alert and the USGS event page. Quiet states still say: *"Quiet is not nothing — it may mean the fault is locked."*
+Esri Dark Gray Canvas. Dots sized by magnitude and coloured by age (or by depth). Click any one for magnitude type, depth, felt reports, MMI, PAGER alert and the USGS event page. Quiet states still say: *"Quiet is not nothing: on a plate boundary it may mean the fault is locked, and inland it means strain is building very slowly."*
 
 ---
 
